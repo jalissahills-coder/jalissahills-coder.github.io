@@ -51,8 +51,8 @@ box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 24px 50px rgba(0,0,0,.5),0 4px 1
 dl{margin:22px 0 0;display:grid;grid-template-columns:8.5em minmax(0,1fr);border-top:1px solid var(--line)}
 dt,dd{margin:0;padding:11px 0;border-bottom:1px solid var(--line)}
 dt{font-size:14px;color:var(--mute);font-weight:500}
-.pages{display:flex;flex-direction:column;gap:18px;padding:4px 4px 14px}
-.pages button{width:100%;max-width:560px;padding:0;border:1px solid var(--line);border-radius:6px;background:#fff;cursor:zoom-in;
+.pages{--h:min(76vh,740px);display:flex;flex-direction:column;align-items:center;gap:16px;height:var(--h);overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;padding:14px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.pages button{flex:none;width:min(100%,calc((var(--h) - 30px) * 0.773));scroll-snap-align:center;padding:0;border:1px solid var(--line);border-radius:6px;background:#fff;cursor:zoom-in;
 box-shadow:0 10px 30px rgba(18,21,28,.12)}
 .pages button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .pages img{width:100%;display:block;border-radius:6px}
@@ -144,7 +144,7 @@ document.getElementById('samples').innerHTML=S.map((s,i)=>`
   </div>
   <div>
    <div class="pages">${s.pages.map((p,j)=>`<button data-open="${i}" data-page="${j}" aria-label="Open page ${j+1} of sample ${i+1}"><img src="${p}" alt="Sample ${i+1}, page ${j+1}" loading="lazy"></button>`).join('')}</div>
-   <p class="hint">Select a page to read it full size.</p>
+   <p class="hint">Scroll inside the pane to see each page. Select a page to read it full size.</p>
   </div>
  </div>
 </section>`).join('');

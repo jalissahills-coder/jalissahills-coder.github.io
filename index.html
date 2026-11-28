@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jalissa Hills' Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, confident, editorial; the writing is the star
+   IDEA: a printed press folio, pages laid out on a desk for a reader
+   PICTURE: the three real sample pages fanned on a deep ink field
+   COLOUR and TYPE: deep ink field, white paper, one cobalt accent; Fraunces titles, Inter body
+   LAYOUT: ink hero band with name and fanned pages, then one band per sample, contact footer */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#16181d,#eceef2);--mute:light-dark(#5b6170,#a3a9b6);
+--line:light-dark(#e3e6ec,#262a33);--panel:light-dark(#f4f6fa,#171a21);
+--hero:#12151c;--accent:light-dark(#2347d9,#8ea6ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+a{color:var(--accent)}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(36px,5vw,72px) max(5vw,18px)}
+.hero{background:var(--hero);color:#f2f3f6;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5vw,54px)}
+.role{font-size:18px;color:#c9cdd6;margin:14px 0 22px;max-width:34em}
+.role b{color:#fff;font-weight:600}
+.hero p.lead{color:#d6d9e0;max-width:34em;margin:0 0 26px}
+.jump{display:flex;flex-wrap:wrap;gap:10px}
+.jump a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #3a4150;border-radius:999px;color:#fff;text-decoration:none;font-size:15px}
+.jump a:hover,.jump a:focus-visible{border-color:#8ea6ff;background:#1c2230;outline:none}
+.fan{position:relative;height:clamp(300px,38vw,440px)}
+.fan button{position:absolute;top:50%;left:50%;width:46%;aspect-ratio:8.5/11;padding:0;border:0;border-radius:4px;background:#fff;cursor:zoom-in;
+box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 24px 50px rgba(0,0,0,.5),0 4px 10px rgba(0,0,0,.35);transition:transform .35s ease}
+.fan img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:4px;display:block}
+.fan .p1{transform:translate(-112%,-50%) rotate(-7deg)}
+.fan .p2{transform:translate(-50%,-54%);z-index:2}
+.fan .p3{transform:translate(12%,-50%) rotate(7deg)}
+.fan button:hover,.fan button:focus-visible{outline:2px solid #8ea6ff;outline-offset:3px;z-index:3}
+.sample{border-top:1px solid var(--line)}
+.sample .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,60px);align-items:start}
+.kind{font-size:14px;font-weight:600;color:var(--accent);margin:0 0 10px}
+.sample h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:16px}
+.sample p{margin:0 0 16px;max-width:36em}
+dl{margin:22px 0 0;display:grid;grid-template-columns:8.5em minmax(0,1fr);border-top:1px solid var(--line)}
+dt,dd{margin:0;padding:11px 0;border-bottom:1px solid var(--line)}
+dt{font-size:14px;color:var(--mute);font-weight:500}
+.pages{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 14px}
+.pages button{flex:0 0 min(78%,420px);scroll-snap-align:start;padding:0;border:1px solid var(--line);border-radius:6px;background:#fff;cursor:zoom-in;
+box-shadow:0 10px 30px rgba(18,21,28,.12)}
+.pages button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.pages img{width:100%;display:block;border-radius:6px}
+.hint{font-size:14px;color:var(--mute);margin-top:4px}
+.note{background:var(--panel)}
+.note .wrap{display:flex;flex-wrap:wrap;gap:18px 48px;justify-content:space-between;align-items:center}
+.note p{margin:0;max-width:44em;color:var(--mute)}
+.note strong{color:var(--ink)}
+.contact{font-size:17px}
+#lb{position:fixed;inset:0;background:rgba(8,10,14,.92);display:none;z-index:10;overflow:auto;padding:56px max(4vw,12px) 32px}
+#lb.on{display:block}
+#lb img{display:block;max-width:min(900px,100%);margin:0 auto 18px;border-radius:4px;background:#fff}
+#lb .bar{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px max(4vw,12px);background:rgba(8,10,14,.85);color:#fff;font-size:15px}
+#lb .bar button{min-height:44px;min-width:44px;padding:0 14px;border:1px solid #444b59;border-radius:8px;background:transparent;color:#fff;font:inherit;cursor:pointer}
+#lb .bar button:focus-visible{outline:2px solid #8ea6ff}
+@media(max-width:860px){.hero .wrap,.sample .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.fan{height:300px}.fan button{width:52%}dl{grid-template-columns:minmax(0,1fr)}dt{padding-bottom:0;border:0}dd{padding-top:2px}}
+@media(prefers-reduced-motion:reduce){.fan button{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Jalissa Hills</h1>
+      <p class="role">Writing samples for <b>Director, Corporate Communications</b> at Machinify</p>
+      <p class="lead">Three pieces chosen to show range: executive ghostwriting through an acquisition, plain-language writing on complex topics for an external audience, and a values-driven employee welcome written in a senior leader's voice.</p>
+      <nav class="jump" aria-label="Samples">
+        <a href="#acquisition">1. Executive message</a>
+        <a href="#external">2. External articles</a>
+        <a href="#culture">3. Culture and values</a>
+      </nav>
+    </div>
+    <div class="fan" aria-label="Preview of the three samples">
+      <button class="p1" data-open="0" aria-label="Open sample 1"><img src="narrative-1.jpg" alt="First page of sample 1"></button>
+      <button class="p2" data-open="1" aria-label="Open sample 2"><img src="inprs-1.jpg" alt="First page of sample 2"></button>
+      <button class="p3" data-open="2" aria-label="Open sample 3"><img src="sustain-1.jpg" alt="First page of sample 3"></button>
+    </div>
+  </div>
+</header>
+
+<main id="samples"></main>
+
+<section class="band note">
+  <div class="wrap">
+    <p><strong>A note on confidentiality.</strong> Internal pieces are shared with confidential names and figures redacted. I am glad to walk through the strategy, stakeholders, and results behind any of them in conversation.</p>
+    <p class="contact">jalissahills@gmail.com</p>
+  </div>
+</section>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Sample viewer">
+  <div class="bar"><span id="lbt"></span><button id="lbx" type="button">Close</button></div>
+  <div id="lbp"></div>
+</div>
+
+<script>
+{
+const S=[
+ {id:'acquisition',kind:'Internal · Executive communications',
+  title:'One year together: Narrative Science joins Salesforce and Tableau',
+  body:['An all-team message marking the first anniversary of an acquisition, written in partnership with and signed by the SVP and GM of Tableau and two VPs. The goal was to keep an acquired team engaged and connected a year into integration: recognize what they had built while navigating new roles and colleagues, tie their work to the road ahead, and close with a meaningful thank-you.',
+   'It reflects how I approach change communications well after launch day, and how I write in an executive’s voice about AI and analytics in terms everyone can follow.'],
+  meta:[['Audience','Acquired employees and their new colleagues'],['Channel','Executive email'],['My role','Drafted and refined the message with senior executives'],['Shows','Executive voice, M&A integration, recognition, AI and data storytelling']],
+  pages:['narrative-1.jpg','narrative-2.jpg']},
+ {id:'external',kind:'External · Member communications',
+  title:'Making retirement rules and investing plain for public employees',
+  body:['Three bylined articles I wrote for the Indiana Public Retirement System (INPRS), the state agency that administers pension plans for Indiana’s public employees. They explain who can draw a pension while still working, walk members step by step through the online retirement application, and introduce stocks, bonds and commodities for new investors.',
+   'Each piece takes technical, rules-heavy material and makes it clear, friendly and actionable for a broad audience, with a direct next step and a way to get help.'],
+  meta:[['Audience','Public-sector members and retirees'],['Channel','Member-facing articles'],['My role','Writer'],['Shows','Plain language, complex topics, external voice, clear calls to action']],
+  pages:['inprs-1.jpg','inprs-2.jpg']},
+ {id:'culture',kind:'Internal · Culture and onboarding',
+  title:'We’re planting a tree in your honor',
+  body:['A welcome message for new hires, part of Salesforce’s onboarding series and signed by the Chief Impact Officer. Each new employee learned a tree had been donated on their behalf, connecting them to sustainability, one of the company’s core values, from their first days.',
+   'It shows how I turn a company value into a personal moment, write in a senior leader’s voice, and give employees clear ways to take part.'],
+  meta:[['Audience','New employees'],['Channel','Onboarding email series'],['My role','Drafted and refined the message with senior executives'],['Shows','Values activation, employee storytelling, leader voice, calls to action']],
+  pages:['sustain-1.jpg','sustain-2.jpg']}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('samples').innerHTML=S.map((s,i)=>`
+<section class="band sample" id="${s.id}">
+ <div class="wrap">
+  <div>
+   <p class="kind">Sample ${i+1} · ${esc(s.kind)}</p>
+   <h2>${esc(s.title)}</h2>
+   ${s.body.map(p=>`<p>${esc(p)}</p>`).join('')}
+   <dl>${s.meta.map(m=>`<dt>${esc(m[0])}</dt><dd>${esc(m[1])}</dd>`).join('')}</dl>
+  </div>
+  <div>
+   <div class="pages">${s.pages.map((p,j)=>`<button data-open="${i}" data-page="${j}" aria-label="Open page ${j+1} of sample ${i+1}"><img src="${p}" alt="Sample ${i+1}, page ${j+1}" loading="lazy"></button>`).join('')}</div>
+   <p class="hint">Select a page to read it full size.</p>
+  </div>
+ </div>
+</section>`).join('');
+const lb=document.getElementById('lb'),lbp=document.getElementById('lbp'),lbt=document.getElementById('lbt'),lbx=document.getElementById('lbx');
+let last=null;
+const open=(i,j,btn)=>{last=btn;const s=S[i];lbt.textContent=`Sample ${i+1}: ${s.title}`;
+ lbp.innerHTML=s.pages.map((p,k)=>`<img src="${p}" alt="Sample ${i+1}, page ${k+1}" id="lbi${k}">`).join('');
+ lb.classList.add('on');document.body.style.overflow='hidden';lb.scrollTop=0;
+ if(j){const t=document.getElementById('lbi'+j);t&&t.addEventListener('load',()=>t.scrollIntoView(),{once:true});t&&t.complete&&t.scrollIntoView()}
+ lbx.focus()};
+const close=()=>{lb.classList.remove('on');document.body.style.overflow='';last&&last.focus()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)open(+b.dataset.open,+(b.dataset.page||0),b)});
+lbx.addEventListener('click',close);
+lb.addEventListener('click',e=>{if(e.target===lb||e.target===lbp)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('on'))close()});
+}
+</script>
+</body>
+</html>

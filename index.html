@@ -4,16 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Jalissa Hills, senior communications leader in internal communications, executive communications and organizational change.">
 <title>Jalissa Hills' Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: calm, confident, editorial; the writing is the star
-   IDEA: a printed press folio, pages laid out on a desk for a reader
-   PICTURE: the three real sample pages fanned on a deep ink field
-   COLOUR and TYPE: deep ink field, white paper, one cobalt accent; Fraunces titles, Inter body
-   LAYOUT: ink hero band with name and fanned pages, then one band per sample, contact footer */
+/* VOICE: warm, assured, executive; a person first, then the proof
+   IDEA: a communications leader's one-page brief, the kind handed to an executive before a big moment
+   PICTURE: a "brief at a glance" card on the ink field: the four numbers that prove the work
+   COLOUR and TYPE: deep ink hero, white paper, one cobalt accent; Fraunces headings, Inter body (matches the samples page)
+   LAYOUT: hero (name, brief, card), story as a dated career path, expertise grid with proof, samples call-out, contact */
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#16181d,#eceef2);--mute:light-dark(#5b6170,#a3a9b6);
 --line:light-dark(#e3e6ec,#262a33);--panel:light-dark(#f4f6fa,#171a21);
@@ -21,144 +22,172 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1;text-wrap:balance;margin:0}
 a{color:var(--accent)}
 .wrap{max-width:1180px;margin:0 auto}
-.band{padding:clamp(36px,5vw,72px) max(5vw,18px)}
-.hero{background:var(--hero);color:#f2f3f6;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(36px,5vw,54px)}
-.role{font-size:18px;color:#c9cdd6;margin:14px 0 22px;max-width:34em}
-.role b{color:#fff;font-weight:600}
-.hero p.lead{color:#d6d9e0;max-width:34em;margin:0 0 26px}
-.jump{display:flex;flex-wrap:wrap;gap:10px}
-.jump a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #3a4150;border-radius:999px;color:#fff;text-decoration:none;font-size:15px}
-.jump a:hover,.jump a:focus-visible{border-color:#8ea6ff;background:#1c2230;outline:none}
-.fan{position:relative;height:clamp(300px,38vw,440px)}
-.fan button{position:absolute;top:50%;left:50%;width:46%;aspect-ratio:8.5/11;padding:0;border:0;border-radius:4px;background:#fff;cursor:zoom-in;
-box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 24px 50px rgba(0,0,0,.5),0 4px 10px rgba(0,0,0,.35);transition:transform .35s ease}
-.fan img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:4px;display:block}
-.fan .p1{transform:translate(-112%,-50%) rotate(-7deg)}
+.band{padding:clamp(40px,5.5vw,80px) max(5vw,18px)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px max(5vw,18px);background:var(--hero);color:#fff;border-bottom:1px solid #232835}
+.top .me{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:19px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px}
+.top nav a{color:#d6dbe6;text-decoration:none;font-size:15px;padding:0 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px}
+.top nav a:hover,.top nav a:focus-visible{background:#1f2533;color:#fff;outline:none}
+.hero{background:var(--hero);color:#eef0f4}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,56px)}
+.tag{font-size:clamp(18px,2vw,21px);color:#fff;margin:16px 0 18px;max-width:30em;line-height:1.45}
+.hero p.brief{color:#cfd4de;max-width:36em;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15.5px;text-decoration:none}
+.btn.solid{background:#8ea6ff;color:#0d1120}
+.btn.solid:hover,.btn.solid:focus-visible{background:#b3c3ff;outline:none}
+.btn.line{border:1px solid #3d4556;color:#fff}
+.btn.line:hover,.btn.line:focus-visible{border-color:#8ea6ff;background:#1c2230;outline:none}
+.card{background:#fff;color:#16181d;border-radius:10px;padding:26px 26px 22px;box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 26px 60px rgba(0,0,0,.45);transform:rotate(1.2deg)}
+.card h2{font-size:15px;font-family:Inter,sans-serif;font-weight:600;color:#2347d9;margin-bottom:6px}
+.stat{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:baseline;padding:14px 0;border-top:1px solid #e6e9ef}
+.stat:first-of-type{border-top:0}
+.stat b{font-family:Fraunces,Georgia,serif;font-size:clamp(34px,4vw,44px);line-height:1;white-space:nowrap}
+.stat span{font-size:15px;color:#454b58;line-height:1.4}
+.card small{display:block;margin-top:10px;font-size:13px;color:#6a7080}
+.sec h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:14px}
+.sec .intro{max-width:40em;margin:0 0 34px;color:var(--mute);font-size:17.5px}
+.story .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
+.story p{margin:0 0 16px;max-width:36em}
+ol.path{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+ol.path li{position:relative;padding:0 0 26px 26px}
+ol.path li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+ol.path li:last-child{padding-bottom:0}
+ol.path li:last-child::before{background:var(--accent)}
+.when{font-size:14px;color:var(--mute);white-space:nowrap}
+ol.path h3{font-family:Inter,sans-serif;font-size:17px;font-weight:600;margin:2px 0 4px}
+ol.path p{margin:0;color:var(--mute);font-size:15.5px}
+.exp{background:var(--panel)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pill{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:24px}
+.pill h3{font-size:22px;margin-bottom:10px}
+.pill p{margin:0 0 14px;font-size:15.5px}
+.pill .proof{margin:0;font-size:14.5px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px}
+.also{margin-top:26px;color:var(--mute);font-size:15.5px;max-width:60em}
+.samples .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.samples ul{margin:0 0 26px;padding:0;list-style:none}
+.samples li{padding:12px 0;border-bottom:1px solid var(--line)}
+.samples li b{display:block}
+.samples li span{color:var(--mute);font-size:15px}
+.samples .btn.solid{background:var(--accent);color:light-dark(#fff,#0d1120)}
+.fan{position:relative;height:clamp(280px,32vw,380px);display:block}
+.fan img{position:absolute;top:50%;left:50%;width:44%;aspect-ratio:8.5/11;object-fit:cover;object-position:top;border-radius:4px;background:#fff;border:1px solid var(--line);box-shadow:0 18px 40px rgba(18,21,28,.2)}
+.fan .p1{transform:translate(-110%,-50%) rotate(-6deg)}
 .fan .p2{transform:translate(-50%,-54%);z-index:2}
-.fan .p3{transform:translate(12%,-50%) rotate(7deg)}
-.fan button:hover,.fan button:focus-visible{outline:2px solid #8ea6ff;outline-offset:3px;z-index:3}
-.sample{border-top:1px solid var(--line)}
-.sample .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,60px);align-items:start}
-.kind{font-size:14px;font-weight:600;color:var(--accent);margin:0 0 10px}
-.sample h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:16px}
-.sample p{margin:0 0 16px;max-width:36em}
-dl{margin:22px 0 0;display:grid;grid-template-columns:8.5em minmax(0,1fr);border-top:1px solid var(--line)}
-dt,dd{margin:0;padding:11px 0;border-bottom:1px solid var(--line)}
-dt{font-size:14px;color:var(--mute);font-weight:500}
-.pages{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 14px}
-.pages button{flex:0 0 min(78%,420px);scroll-snap-align:start;padding:0;border:1px solid var(--line);border-radius:6px;background:#fff;cursor:zoom-in;
-box-shadow:0 10px 30px rgba(18,21,28,.12)}
-.pages button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.pages img{width:100%;display:block;border-radius:6px}
-.hint{font-size:14px;color:var(--mute);margin-top:4px}
-.note{background:var(--panel)}
-.note .wrap{display:flex;flex-wrap:wrap;gap:18px 48px;justify-content:space-between;align-items:center}
-.note p{margin:0;max-width:44em;color:var(--mute)}
-.note strong{color:var(--ink)}
-.contact{font-size:17px}
-#lb{position:fixed;inset:0;background:rgba(8,10,14,.92);display:none;z-index:10;overflow:auto;padding:56px max(4vw,12px) 32px}
-#lb.on{display:block}
-#lb img{display:block;max-width:min(900px,100%);margin:0 auto 18px;border-radius:4px;background:#fff}
-#lb .bar{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px max(4vw,12px);background:rgba(8,10,14,.85);color:#fff;font-size:15px}
-#lb .bar button{min-height:44px;min-width:44px;padding:0 14px;border:1px solid #444b59;border-radius:8px;background:transparent;color:#fff;font:inherit;cursor:pointer}
-#lb .bar button:focus-visible{outline:2px solid #8ea6ff}
-@media(max-width:860px){.hero .wrap,.sample .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.fan{height:300px}.fan button{width:52%}dl{grid-template-columns:minmax(0,1fr)}dt{padding-bottom:0;border:0}dd{padding-top:2px}}
-@media(prefers-reduced-motion:reduce){.fan button{transition:none}}
+.fan .p3{transform:translate(10%,-50%) rotate(6deg)}
+.contact{background:var(--hero);color:#eef0f4}
+.contact .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 40px}
+.contact h2{font-size:clamp(26px,3vw,36px)}
+.contact p{margin:8px 0 0;color:#c4c9d4;max-width:36em}
+.mail{font-size:clamp(18px,2.2vw,22px);color:#fff;font-weight:600}
+footer{padding:18px max(5vw,18px);font-size:13px;color:#8b92a1;background:var(--hero);border-top:1px solid #232835}
+@media(max-width:900px){.hero .wrap,.story .wrap,.samples .wrap{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card{transform:none;max-width:520px}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.fan{height:260px}.fan img{width:50%}.samples{overflow:hidden}}
+@media(prefers-reduced-motion:no-preference){.card{transition:transform .4s ease}.card:hover{transform:rotate(0)}}
 </style>
 </head>
 <body>
 
-<header class="band hero">
-  <div class="wrap">
-    <div>
-      <h1>Jalissa Hills</h1>
-      <p class="role">Writing samples for <b>Director, Corporate Communications</b> at Machinify</p>
-      <p class="lead">Three pieces chosen to show range: executive ghostwriting through an acquisition, plain-language writing on complex topics for an external audience, and a values-driven employee welcome written in a senior leader's voice.</p>
-      <nav class="jump" aria-label="Samples">
-        <a href="#acquisition">1. Executive message</a>
-        <a href="#external">2. External articles</a>
-        <a href="#culture">3. Culture and values</a>
-      </nav>
-    </div>
-    <div class="fan" aria-label="Preview of the three samples">
-      <button class="p1" data-open="0" aria-label="Open sample 1"><img src="narrative-1.jpg" alt="First page of sample 1"></button>
-      <button class="p2" data-open="1" aria-label="Open sample 2"><img src="inprs-1.jpg" alt="First page of sample 2"></button>
-      <button class="p3" data-open="2" aria-label="Open sample 3"><img src="sustain-1.jpg" alt="First page of sample 3"></button>
-    </div>
-  </div>
+<header class="top">
+  <span class="me">Jalissa Hills</span>
+  <nav aria-label="Main">
+    <a href="#story">Story</a>
+    <a href="#expertise">Expertise</a>
+    <a href="samples.html">Writing samples</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
-<main id="samples"></main>
-
-<section class="band note">
+<section class="band hero">
   <div class="wrap">
-    <p><strong>A note on confidentiality.</strong> Internal pieces are shared with confidential names and figures redacted. I am glad to walk through the strategy, stakeholders, and results behind any of them in conversation.</p>
-    <p class="contact">jalissahills@gmail.com</p>
+    <div>
+      <h1>Jalissa Hills, MS</h1>
+      <p class="tag">Communications leader who helps companies explain change, earn trust, and bring their people along.</p>
+      <p class="brief">For more than 10 years at ServiceNow, Salesforce and in the public sector, I have turned complex business priorities into clear communications. That includes guiding employees through nine acquisitions, writing in executives' voices, and making AI and technology easy for everyone to understand and use.</p>
+      <div class="cta">
+        <a class="btn solid" href="samples.html">Read my writing samples</a>
+        <a class="btn line" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <aside class="card" aria-label="At a glance">
+      <h2>At a glance</h2>
+      <div class="stat"><b>10+</b><span>years in internal, executive and public communications</span></div>
+      <div class="stat"><b>9</b><span>acquisitions supported at Salesforce, including Slack and Tableau</span></div>
+      <div class="stat"><b>83%</b><span>employee sentiment score during M&amp;A integration</span></div>
+      <div class="stat"><b>1,000+</b><span>Analytics Community members at ServiceNow in its first year</span></div>
+      <small>MS, Integrated Marketing Communications, Roosevelt University</small>
+    </aside>
   </div>
 </section>
 
-<div id="lb" role="dialog" aria-modal="true" aria-label="Sample viewer">
-  <div class="bar"><span id="lbt"></span><button id="lbx" type="button">Close</button></div>
-  <div id="lbp"></div>
-</div>
+<section class="band sec story" id="story">
+  <div class="wrap">
+    <div>
+      <h2>My story</h2>
+      <p>I studied mass communication at Grambling State University and started my career in media and brand work, first at Black Enterprise magazine and then on brand engagement for McDonald's. Those roles taught me that every message has an audience with its own needs, and that good communication meets people where they are.</p>
+      <p>In the public sector at the Indiana Public Retirement System, I explained retirement policy in plain language and spoke for the organization on media inquiries. At Salesforce, I grew from enablement and executive communications into leading employee communications for global M&amp;A onboarding. Most recently at ServiceNow, I led communications for the company's AI and analytics portfolio.</p>
+      <p>Across all of it, my job has been the same: help leaders say what matters clearly, and help employees understand what is changing and why it matters to them.</p>
+    </div>
+    <ol class="path" aria-label="Career path">
+      <li><span class="when">2023 to 2026</span><h3>Analytics Product Communications Lead, ServiceNow</h3><p>Advised product and business leaders on internal messaging for the global AI and analytics portfolio. Grew employee adoption of AI and analytics tools from a low base into thousands of monthly active users.</p></li>
+      <li><span class="when">2021 to 2023</span><h3>Employee Communications Manager, Global M&amp;A Onboarding, Salesforce</h3><p>Counseled executives across nine acquisitions, ghostwrote leadership messages, and built onboarding frameworks used across simultaneous integrations.</p></li>
+      <li><span class="when">2018 to 2021</span><h3>Enablement and Executive Communications, Salesforce</h3><p>Advised C-suite leaders on thought leadership, partnered with a VP on town halls, mentored team members, and designed employee pulse surveys.</p></li>
+      <li><span class="when">2016 to 2018</span><h3>Communications and Public Information Specialist, Indiana Public Retirement System</h3><p>Served as spokesperson for media inquiries and public records requests, and wrote newsletters, videos and FAQs for public employees.</p></li>
+      <li><span class="when">2012 to 2016</span><h3>Media and brand roles</h3><p>Black Enterprise magazine and brand engagement for McDonald's.</p></li>
+    </ol>
+  </div>
+</section>
 
-<script>
-{
-const S=[
- {id:'acquisition',kind:'Internal · Executive communications',
-  title:'One year together: Narrative Science joins Salesforce and Tableau',
-  body:['An all-team message marking the first anniversary of an acquisition, written in partnership with and signed by the SVP and GM of Tableau and two VPs. The goal was to keep an acquired team engaged and connected a year into integration: recognize what they had built while navigating new roles and colleagues, tie their work to the road ahead, and close with a meaningful thank-you.',
-   'It reflects how I approach change communications well after launch day, and how I write in an executive’s voice about AI and analytics in terms everyone can follow.'],
-  meta:[['Audience','Acquired employees and their new colleagues'],['Channel','Executive email'],['My role','Drafted and refined the message with senior executives'],['Shows','Executive voice, M&A integration, recognition, AI and data storytelling']],
-  pages:['narrative-1.jpg','narrative-2.jpg']},
- {id:'external',kind:'External · Member communications',
-  title:'Making retirement rules and investing plain for public employees',
-  body:['Three bylined articles I wrote for the Indiana Public Retirement System (INPRS), the state agency that administers pension plans for Indiana’s public employees. They explain who can draw a pension while still working, walk members step by step through the online retirement application, and introduce stocks, bonds and commodities for new investors.',
-   'Each piece takes technical, rules-heavy material and makes it clear, friendly and actionable for a broad audience, with a direct next step and a way to get help.'],
-  meta:[['Audience','Public-sector members and retirees'],['Channel','Member-facing articles'],['My role','Writer'],['Shows','Plain language, complex topics, external voice, clear calls to action']],
-  pages:['inprs-1.jpg','inprs-2.jpg']},
- {id:'culture',kind:'Internal · Culture and onboarding',
-  title:'We’re planting a tree in your honor',
-  body:['A welcome message for new hires, part of Salesforce’s onboarding series and signed by the Chief Impact Officer. Each new employee learned a tree had been donated on their behalf, connecting them to sustainability, one of the company’s core values, from their first days.',
-   'It shows how I turn a company value into a personal moment, write in a senior leader’s voice, and give employees clear ways to take part.'],
-  meta:[['Audience','New employees'],['Channel','Onboarding email series'],['My role','Drafted and refined the message with senior executives'],['Shows','Values activation, employee storytelling, leader voice, calls to action']],
-  pages:['sustain-1.jpg','sustain-2.jpg']}
-];
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.getElementById('samples').innerHTML=S.map((s,i)=>`
-<section class="band sample" id="${s.id}">
- <div class="wrap">
-  <div>
-   <p class="kind">Sample ${i+1} · ${esc(s.kind)}</p>
-   <h2>${esc(s.title)}</h2>
-   ${s.body.map(p=>`<p>${esc(p)}</p>`).join('')}
-   <dl>${s.meta.map(m=>`<dt>${esc(m[0])}</dt><dd>${esc(m[1])}</dd>`).join('')}</dl>
+<section class="band sec exp" id="expertise">
+  <div class="wrap">
+    <h2>Expertise</h2>
+    <p class="intro">What I bring to a communications team, and where I have done it.</p>
+    <div class="grid">
+      <article class="pill"><h3>Change and transformation</h3><p>Clear communications that guide employees through complex organizational change, with onboarding frameworks that scale.</p><p class="proof">Nine acquisitions at Salesforce, with an 83% employee sentiment score.</p></article>
+      <article class="pill"><h3>Executive communications</h3><p>Ghostwriting and counsel that keeps each leader's authentic voice, including for sensitive moments.</p><p class="proof">Partnered with HR, Legal and senior leaders on high-stakes integration messages.</p></article>
+      <article class="pill"><h3>AI and technology</h3><p>Making complex tools clear and useful for every audience, and using AI responsibly with human review.</p><p class="proof">Grew AI and analytics tool adoption at ServiceNow into thousands of monthly users.</p></article>
+      <article class="pill"><h3>Employee engagement</h3><p>Campaigns, events and storytelling that connect people to culture, values and priorities.</p><p class="proof">Built the ServiceNow Analytics Community to more than 1,000 members in a year.</p></article>
+      <article class="pill"><h3>Listening and insight</h3><p>Pulse surveys and employee feedback turned into recommendations leaders can act on.</p><p class="proof">Designed pulse surveys at Salesforce and turned results into leadership recommendations.</p></article>
+      <article class="pill"><h3>Plain language, any channel</h3><p>Email, intranet, newsletters, video, town halls and public FAQs, each written for how people actually read it.</p><p class="proof">Public information, media inquiries and member newsletters at INPRS.</p></article>
+    </div>
+    <p class="also">Also: leadership communications, enterprise storytelling, reputation and issues management, onboarding programs, and cross-functional leadership.</p>
   </div>
-  <div>
-   <div class="pages">${s.pages.map((p,j)=>`<button data-open="${i}" data-page="${j}" aria-label="Open page ${j+1} of sample ${i+1}"><img src="${p}" alt="Sample ${i+1}, page ${j+1}" loading="lazy"></button>`).join('')}</div>
-   <p class="hint">Select a page to read it full size.</p>
+</section>
+
+<section class="band sec samples">
+  <div class="wrap">
+    <div>
+      <h2>Selected writing</h2>
+      <p class="intro">Three pieces that show my range across internal and external audiences.</p>
+      <ul>
+        <li><b>One year together</b><span>An executive message to an acquired team, one year after integration</span></li>
+        <li><b>Retirement rules, made plain</b><span>Member-facing articles for a state pension system</span></li>
+        <li><b>We're planting a tree in your honor</b><span>A values-driven welcome for new employees</span></li>
+      </ul>
+      <a class="btn solid" href="samples.html">Read the samples</a>
+    </div>
+    <a class="fan" href="samples.html" aria-label="Open writing samples">
+      <img class="p1" src="narrative-1.jpg" alt="">
+      <img class="p2" src="inprs-1.jpg" alt="">
+      <img class="p3" src="sustain-1.jpg" alt="">
+    </a>
   </div>
- </div>
-</section>`).join('');
-const lb=document.getElementById('lb'),lbp=document.getElementById('lbp'),lbt=document.getElementById('lbt'),lbx=document.getElementById('lbx');
-let last=null;
-const open=(i,j,btn)=>{last=btn;const s=S[i];lbt.textContent=`Sample ${i+1}: ${s.title}`;
- lbp.innerHTML=s.pages.map((p,k)=>`<img src="${p}" alt="Sample ${i+1}, page ${k+1}" id="lbi${k}">`).join('');
- lb.classList.add('on');document.body.style.overflow='hidden';lb.scrollTop=0;
- if(j){const t=document.getElementById('lbi'+j);t&&t.addEventListener('load',()=>t.scrollIntoView(),{once:true});t&&t.complete&&t.scrollIntoView()}
- lbx.focus()};
-const close=()=>{lb.classList.remove('on');document.body.style.overflow='';last&&last.focus()};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)open(+b.dataset.open,+(b.dataset.page||0),b)});
-lbx.addEventListener('click',close);
-lb.addEventListener('click',e=>{if(e.target===lb||e.target===lbp)close()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('on'))close()});
-}
-</script>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's talk</h2>
+      <p>I am glad to walk through the strategy and results behind any of my work.</p>
+    </div>
+    <a class="mail" href="mailto:jalissahills@gmail.com">jalissahills@gmail.com</a>
+  </div>
+</section>
+<footer>Internal writing samples are shared with confidential names and figures redacted.</footer>
+
 </body>
 </html>
